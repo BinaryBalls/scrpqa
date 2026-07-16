@@ -1,5 +1,5 @@
 # SCRPQA — Sanskrit Compound Resolver & Philosophical QA System
-**Medicaps University | B.Tech CSE Major Project | 2025–2026**
+
 
 A RAG-based AI system for Sanskrit-grounded Bhagavad Gita querying, with Sanskrit NLP preprocessing (sandhi splitting + compound decomposition), dual-layer ChromaDB indexing, LaBSE embeddings, cross-encoder reranking, Groq LLaMA 3.3 70B generation, and RAGAS-based Adaptive Re-Retrieval (ARR).
 
