@@ -1,0 +1,30 @@
+# Sanskrit NLP
+indic-nlp-library==0.92
+requests>=2.31.0
+
+# Embeddings + Retrieval
+sentence-transformers==2.2.2
+chromadb==0.4.24
+
+# LLM
+groq>=0.4.0
+
+# Evaluation
+ragas==0.1.21
+datasets>=2.14.0
+
+# Backend
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+sqlalchemy>=2.0.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+
+# Data
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Dev
+pytest>=7.4.0
+black>=23.0.0
+httpx>=0.24.0  # for FastAPI test client
