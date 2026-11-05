@@ -1,0 +1,21 @@
+{
+  "_note": "Golden set for the live RAG regression test. in_scope questions and expected chapters are taken from eval/dataset_builder.py (relevant_chapters). A question counts as a retrieval hit when at least one retrieved verse comes from an expected chapter.",
+  "in_scope": [
+    {"id": "Q001", "question": "What does the Gita say about performing duty without attachment to results?", "expected_chapters": [2, 3, 5]},
+    {"id": "Q002", "question": "What is the concept of nishkama karma in the Bhagavad Gita?", "expected_chapters": [2, 3]},
+    {"id": "Q006", "question": "What does the Gita say about the immortality of the soul?", "expected_chapters": [2]},
+    {"id": "Q010", "question": "How does the Gita describe maya?", "expected_chapters": [7]},
+    {"id": "Q016", "question": "How does the Gita describe the practice of meditation?", "expected_chapters": [6]},
+    {"id": "Q017", "question": "What does Krishna say about controlling the mind?", "expected_chapters": [6]},
+    {"id": "Q021", "question": "What are the three gunas and how do they influence human nature?", "expected_chapters": [14, 17, 18]},
+    {"id": "Q032", "question": "What does Krishna reveal in the Vishvarupa (cosmic form) in Chapter 11?", "expected_chapters": [11]},
+    {"id": "Q033", "question": "What does the Gita say about divine birth — why Krishna takes human form?", "expected_chapters": [4]},
+    {"id": "Q040", "question": "What are the divine and demonic qualities described in the Gita?", "expected_chapters": [16]},
+    {"id": "Q049", "question": "What is Krishna's final instruction to Arjuna at the end of the Gita?", "expected_chapters": [18]},
+    {"id": "Q061", "question": "What are the twenty qualities of wisdom described in Chapter 13?", "expected_chapters": [13]}
+  ],
+  "out_of_scope": [
+    {"id": "X001", "question": "What is the capital city of France?"},
+    {"id": "X002", "question": "How do I install Python packages with pip?"}
+  ]
+}

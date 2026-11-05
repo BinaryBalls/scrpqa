@@ -1,0 +1,11 @@
+# Light dependencies for the test suite.
+# The fast tests and UI tests do NOT need torch / chromadb / sentence-transformers.
+# Those (requirements.txt) are only needed for `pytest -m live`.
+pytest>=8.0
+pytest-playwright>=0.5
+httpx>=0.24
+fastapi>=0.100
+sqlalchemy>=2.0
+pydantic>=2.0
+python-dotenv>=1.0
+groq>=0.4
